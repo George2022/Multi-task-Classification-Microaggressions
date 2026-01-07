@@ -1,0 +1,6 @@
+# model outputs / checkpoints
+outputs/
+checkpoints/
+*.pt
+*.bin
+*.ckpt

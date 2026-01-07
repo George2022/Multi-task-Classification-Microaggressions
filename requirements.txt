@@ -1,0 +1,15 @@
+torch
+transformers
+transformers[torch]
+datasets
+evaluate
+scikit-learn
+pandas
+numpy
+matplotlib
+tqdm
+pyyaml
+huggingface_hub[cli]
+accelerate
+seaborn
+protobuf
